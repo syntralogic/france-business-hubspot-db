@@ -1,16 +1,16 @@
 == files
-total 97056
--rw-r--r-- 1 runner runner    37010 Nov 23 17:15 hubspot_TEST_100_rows.csv
--rw-r--r-- 1 runner runner 99329060 Nov 23 17:15 hubspot_companies_2026-11-23_part01.csv
--rw-r--r-- 1 runner runner     5401 Nov 23 17:15 hubspot_errors_2026-11-23.csv
+total 97084
+-rw-r--r-- 1 runner runner    37010 Nov 30 18:11 hubspot_TEST_100_rows.csv
+-rw-r--r-- 1 runner runner 99364600 Nov 30 18:11 hubspot_companies_2026-11-30_part01.csv
+-rw-r--r-- 1 runner runner     5401 Nov 30 18:11 hubspot_errors_2026-11-30.csv
 == lines per file
      101 data/exports/hubspot_TEST_100_rows.csv
-  293510 data/exports/hubspot_companies_2026-11-23_part01.csv
-      56 data/exports/hubspot_errors_2026-11-23.csv
+  293510 data/exports/hubspot_companies_2026-11-30_part01.csv
+      56 data/exports/hubspot_errors_2026-11-30.csv
   293667 total
 == result
-2026-11-23 17:15:12,015 INFO fbdb.export Export finished: {'exported': 293509, 'rejected': 0, 'warnings': 55, 'files': ['data/exports/hubspot_companies_2026-11-23_part01.csv'], 'error_report': 'data/exports/hubspot_errors_2026-11-23.csv'}
-{'exported': 293509, 'rejected': 0, 'warnings': 55, 'files': ['data/exports/hubspot_companies_2026-11-23_part01.csv'], 'error_report': 'data/exports/hubspot_errors_2026-11-23.csv'}
+2026-11-30 18:11:51,527 INFO fbdb.export Export finished: {'exported': 293509, 'rejected': 0, 'warnings': 55, 'files': ['data/exports/hubspot_companies_2026-11-30_part01.csv'], 'error_report': 'data/exports/hubspot_errors_2026-11-30.csv'}
+{'exported': 293509, 'rejected': 0, 'warnings': 55, 'files': ['data/exports/hubspot_companies_2026-11-30_part01.csv'], 'error_report': 'data/exports/hubspot_errors_2026-11-30.csv'}
 == error report
 row_number,siret,id_interne,severity,code,field,message,value
 18715,32968071400105,29319,warning,BAD_NUMBER,annualrevenue,Must be numeric; blanked,-1486.00
@@ -83,7 +83,7 @@ fill rate per column (non-empty / rows):
   Website URL                              0    0.0%
   LinkedIn Company Page                    0    0.0%
   Number of Employees                      0    0.0%
-  Annual Revenue                       28122    9.6%
+  Annual Revenue                       29720   10.1%
   SIRET                               293509  100.0%
   SIREN                               293509  100.0%
   Raison sociale                      293509  100.0%
@@ -100,13 +100,13 @@ fill rate per column (non-empty / rows):
   Region                              293509  100.0%
   Categorie taille                    261094   89.0%
   Tranche effectifs                   293509  100.0%
-  Annee CA                             28177    9.6%
-  Certifications                       13904    4.7%
-  RGE qualifications                   12051    4.1%
+  Annee CA                             29775   10.1%
+  Certifications                       14011    4.8%
+  RGE qualifications                   12144    4.1%
   RGE valide jusqu au                      0    0.0%
-  Dirigeant prenom                    133724   45.6%
-  Dirigeant nom                       134533   45.8%
-  Dirigeant fonction                  134198   45.7%
+  Dirigeant prenom                    133721   45.6%
+  Dirigeant nom                       134531   45.8%
+  Dirigeant fonction                  134196   45.7%
   Email professionnel                      0    0.0%
   Statut email                        293509  100.0%
   Statut telephone                         0    0.0%
